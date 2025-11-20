@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.example.test.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ExampleClientMixin",
+		"MerchantScreenMixin",
+		"ScreenAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
